@@ -30,3 +30,7 @@ Se conservan las prácticas originales de OS6, las dos animaciones y las evidenc
 Para revisión visual: `python3 -m http.server 8766`.
 
 jsPDF 4.2.1 está incluido localmente con su licencia; el PDF se genera en el navegador.
+
+## Confirmar alumno al volver a OS6
+
+Al regresar desde Central de archivos o Estación espacial, OS6 pregunta «¿Eres [nombre]?». Sí continúa con la identidad, sesión y progreso existentes; No abre el formulario para otro alumno. Las actividades reutilizan la sesión sin pedir el nombre otra vez. Se conserva el guardado central y las claves de los avances. También se contempla el regreso con Atrás. Pruebas: `node tests/identidad.cjs`.
